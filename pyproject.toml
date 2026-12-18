@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "launchreel"
+version = "1.0.0"
+description = "Launch films from a brief, rendered as editable code"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+
+[project.scripts]
+launchreel = "launchreel.cli:main"
+
+[tool.setuptools]
+packages = ["launchreel"]
